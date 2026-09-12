@@ -1,0 +1,33 @@
+name: Experiment report
+description: Share a reproducible result, including negative results.
+title: "[Experiment]: "
+labels: [experiment]
+body:
+  - type: textarea
+    attributes:
+      label: Research question and hypothesis
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Hardware and RF environment
+      description: Receiver, antenna, gain, sample rate, PPM, location class and scan time.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Controller and protocol
+      description: Objective, starts, steps, sim-steps, tolerance, seeds, ablations and baselines.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Results
+      description: Include every trial or a durable data link, not only successful runs.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Interpretation and limitations
+    validations:
+      required: true

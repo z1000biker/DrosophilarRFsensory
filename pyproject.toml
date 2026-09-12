@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flybrain-rf-explorer"
+version = "0.4.0"
+description = "Closed-loop RF tuning driven by a reconstructed Drosophila connectome"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Nikiforos Kontopoulos (SV1EEX)"}]
+keywords = ["drosophila", "connectome", "software-defined-radio", "rtl-sdr", "neuromorphic", "sensory-substitution"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["numpy>=1.26"]
+
+[project.urls]
+Homepage = "https://github.com/z1000biker/DrosophilarRFsensory"
+Repository = "https://github.com/z1000biker/DrosophilarRFsensory"
+Issues = "https://github.com/z1000biker/DrosophilarRFsensory/issues"
+
+[project.optional-dependencies]
+pluto = ["pyadi-iio>=0.0.19"]
+gui = ["matplotlib>=3.8"]
+audio = ["scipy>=1.11"]
+rtl = ["pyrtlsdr==0.2.93", "setuptools==69.5.1"]
+test = ["pytest>=8"]
+connectome = ["scipy>=1.11", "pandas>=2.0", "pyarrow>=14"]
+
+[project.scripts]
+flybrain-rf = "flybrain_rf.cli:main"
+flybrain-rf-benchmark = "flybrain_rf.benchmark:main"
+flybrain-fm = "flybrain_rf.fm_cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["flybrain_rf*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+results/
+*.npy
+*.npz
+*.feather
+*.part
+build/
+dist/
+*.egg-info/
+flycoinrh/

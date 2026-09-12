@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository and the upstream connectome sources."
+title: "Drosophila RF Sensory: FlyBrain RF Explorer"
+type: software
+authors:
+  - family-names: Kontopoulos
+    given-names: Nikiforos
+    alias: SV1EEX
+version: 0.4.0
+date-released: 2026-09-12
+url: "https://github.com/z1000biker/DrosophilarRFsensory"
+repository-code: "https://github.com/z1000biker/DrosophilarRFsensory"
+license: MIT
+keywords:
+  - Drosophila
+  - connectome
+  - software-defined radio
+  - RTL-SDR
+  - sensory substitution
+  - virtual embodiment
+references:
+  - type: software
+    title: "flycoinrh"
+    authors:
+      - name: "Fruit Fly Dev contributors"
+    url: "https://github.com/fruitflydev/flycoinrh"
+  - type: article
+    title: "Sexual dimorphism in the complete Drosophila male central nervous system connectome"
+    doi: "10.1016/j.cell.2026.08.015"

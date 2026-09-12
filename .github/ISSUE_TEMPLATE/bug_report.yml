@@ -1,0 +1,33 @@
+name: Bug report
+description: Report a reproducible software or hardware-interface problem.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Include the complete error and the command that produced it.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Version or commit
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Input source
+      options: [Synthetic, Saved panorama, RTL-SDR, PlutoSDR, Other]
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Environment
+      description: OS, Python version, receiver model, driver and relevant options.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: true
